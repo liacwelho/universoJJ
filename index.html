@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universo JJ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Fundo GIF -->
+    <div class="gifFundo"></div>
+
+    <h1>Universo JJ</h1>
+
+    <!-- Botão da carta -->
+    <button id="abrirCarta">Abra a cartaaaaa</button> 
+
+    <!-- Carta -->
+    <div id="carta" class="hidden">
+        <p>OIII JOTINHAAAAA <br>
+        Escrevendo esta carta para dizer que você não é apenas uma estrela, e sim um universo, o meu universo. 
+        O universo gigante, infinito. Cheio de possibilidades, que brilha, que chama a atenção. Esse é você, João Pedro.</p>
+
+        <!-- Botão do áudio -->
+        <button id="abrirAudioDentroCarta">Clique para ouvir o áudio </button>
+
+        <!-- Áudio dentro do cartão -->
+        <div id="audioBoxDentroCarta" class="hidden">
+            <audio id="music" controls>
+                <source src="jotinha_e_eu (audio-extractor.net).mp3" type="audio/mpeg">
+                Seu navegador não suporta áudio.
+            </audio>
+        </div>
+    </div>
+
+    <script>
+        const btnCarta = document.getElementById('abrirCarta');
+        const carta = document.getElementById('carta');
+
+        const btnAudioDentroCarta = document.getElementById('abrirAudioDentroCarta');
+        const audioBoxDentroCarta = document.getElementById('audioBoxDentroCarta');
+
+        btnCarta.addEventListener('click', () => {
+            carta.classList.toggle('hidden');
+        });
+
+        btnAudioDentroCarta.addEventListener('click', () => {
+            audioBoxDentroCarta.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
